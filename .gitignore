@@ -1,0 +1,37 @@
+# Private data — never committed
+clients/*/
+!clients/.gitkeep
+!clients/README.md
+
+content/
+!content/.gitkeep
+
+memory/*/
+!memory/.gitkeep
+!memory/README.md
+
+reference-articles/*/
+!reference-articles/.gitkeep
+!reference-articles/README.md
+
+# Real briefs — only templates ship
+briefs/*
+!briefs/brief-template.md
+!briefs/refresh-template.md
+!briefs/README.md
+
+# Temp / scratch
+tmp/
+temp/
+*.tmp
+
+# Downloaded assets
+*.pdf
+*.xlsx
+*.docx
+*.vtt
+*.srt
+
+# Machine-specific
+.env
+settings.local.json
